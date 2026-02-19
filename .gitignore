@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+
+# IntelliJ / IDE
+.idea/
+*.iml
+
+# Node / React
+node_modules/
+build/
+
+# Spring Boot / Maven
+target/
+*.log
+
+# Env files
+.env
